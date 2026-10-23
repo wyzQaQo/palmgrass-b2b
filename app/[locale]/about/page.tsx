@@ -38,7 +38,7 @@ export default async function AboutPage({
       <AboutHero
         founded={t('founded')}
         legalName={t('legalName')}
-        title={t('title')}
+        title={t('h1')}
         description={t('description')}
       />
       <AboutPageContent locale={locale as Locale} />

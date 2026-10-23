@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | Синтетическая соломенная кровля B2B",
-    "description": "Заводские искусственные пальмовые, нипа, cadjan, тростниковые и соломенные панели для курортов и отелей.",
+    "title": "PalmGrass Pro | Производитель искусственной соломенной кровли",
+    "description": "Производитель искусственной соломенной кровли напрямую с завода — панели пальма, нипа, каджан, тростник для резортов, отелей и вилл. Опт и OEM.",
     "keywords": "синтетическая солома, искусственная кровля, B2B опт, огнестойкая солома"
   },
   "nav": {
@@ -36,8 +36,8 @@
     "viewAllProducts": "Вся продукция"
   },
   "products": {
-    "title": "Products",
-    "description": "Browse synthetic thatch panels — palm, nipa, cadjan, reed, straw and makuti profiles",
+    "title": "Панели искусственной соломенной кровли | PalmGrass Pro",
+    "description": "Панели искусственной соломенной кровли напрямую с завода — пальма, нипа, каджан, тростник. Огнестойкие опции, размеры OEM, оптовые цены.",
     "filterCategory": "Category",
     "filterBrand": "Brand",
     "filterPrice": "Price Range",
@@ -62,7 +62,9 @@
     "tabSpecs": "Specifications",
     "tabInstallation": "Installation Guide",
     "tabCertifications": "Certifications",
-    "noSpecs": "No specifications listed."
+    "noSpecs": "No specifications listed.",
+    "heading": "Панели искусственной соломенной кровли",
+    "listHeading": "Ассортимент панелей синтетической соломы"
   },
   "cbm": {
     "title": "CBM & Shipping Calculator",
@@ -95,19 +97,21 @@
     "dragHint": "Drag the handle to compare"
   },
   "projects": {
-    "title": "Projects",
-    "description": "Explore our global installation cases",
-    "region": "Region"
+    "title": "Проекты соломенной кровли | PalmGrass Pro",
+    "description": "Проекты соломенной кровли PalmGrass Pro по всему миру — резорты, отели, виллы над водой, тематические парки. Реальные кейсы установки.",
+    "region": "Region",
+    "heading": "Проекты соломенной кровли"
   },
   "blog": {
-    "title": "Blog & News",
-    "description": "Industry insights and company updates",
+    "title": "Блог об искусственной соломе | PalmGrass Pro",
+    "description": "Блог об искусственной соломе — новости, руководства и советы по синтетической соломенной кровле и искусственным пальмам от PalmGrass Pro.",
     "readMore": "Read More",
-    "backToList": "Back to Blog"
+    "backToList": "Back to Blog",
+    "heading": "Блог об искусственной соломе"
   },
   "about": {
-    "title": "About Us",
-    "description": "Guangzhou-based synthetic thatch manufacturer — factory capacity, certifications, and global resort export experience since 2014.",
+    "title": "О производителе соломенной кровли | PalmGrass Pro",
+    "description": "О производителе соломенной кровли PalmGrass Pro — завод в Гуанчжоу, мощности, сертификаты и экспорт для резортов с 2014 года.",
     "keywords": "synthetic thatch manufacturer, Guangzhou factory, B1 fire thatch, export roofing supplier, PalmGrass Pro",
     "founded": "Est. 2014 · Guangzhou, China",
     "legalName": "PalmGrass Pro Industrial Co., Ltd.",
@@ -148,11 +152,12 @@
     "addressLabel": "Factory Address",
     "emailLabel": "Sales Email",
     "phoneLabel": "Phone / WhatsApp",
-    "contactCtaButton": "Contact Export Team"
+    "contactCtaButton": "Contact Export Team",
+    "heading": "О производителе соломенной кровли"
   },
   "contact": {
-    "title": "Contact Us",
-    "description": "Get in touch for wholesale inquiries and custom orders",
+    "title": "Связаться с производителем соломенной кровли | PalmGrass Pro",
+    "description": "Свяжитесь с производителем соломенной кровли PalmGrass Pro: оптовые запросы, индивидуальные заказы и цены с завода. Ответ в течение 24 часов.",
     "formTitle": "Send Inquiry",
     "name": "Full Name",
     "email": "Email Address",
@@ -175,7 +180,8 @@
     "emailLabel": "Email",
     "phoneLabel": "Phone",
     "addressLabel": "Address",
-    "chatWhatsApp": "Chat on WhatsApp"
+    "chatWhatsApp": "Chat on WhatsApp",
+    "heading": "Связаться с производителем соломенной кровли"
   },
   "footer": {
     "quickLinks": "Quick Links",

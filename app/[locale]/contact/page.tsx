@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { InquiryForm } from '@/components/inquiry-form';
 import { CONTACT_ADDRESS, CONTACT_EMAIL, CONTACT_PHONE } from '@/lib/constants';
 import { buildMetadata } from '@/lib/metadata';
+import { IndexGuide } from '@/components/sections/index-guide';
 
 export function generateStaticParams() {
   return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }];
@@ -35,7 +36,7 @@ export default async function ContactPage({
     <div className="section-padding">
       <div className="container grid gap-12 lg:grid-cols-2">
         <div>
-          <h1 className="mb-3 text-3xl font-bold md:text-4xl">{t('title')}</h1>
+          <h1 className="mb-3 text-3xl font-bold md:text-4xl">{t('h1')}</h1>
           <p className="mb-8 text-muted-foreground">{t('description')}</p>
           <ul className="space-y-3 text-sm text-muted-foreground">
             <li>{CONTACT_ADDRESS}</li>
@@ -47,6 +48,8 @@ export default async function ContactPage({
           <InquiryForm />
         </div>
       </div>
+      <IndexGuide namespace="contact" />
+      <IndexGuide namespace="contact" slot="guide2" />
     </div>
   );
 }

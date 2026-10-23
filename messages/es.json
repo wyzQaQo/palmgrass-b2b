@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "PalmGrass Pro | Palmas Artificiales B2B Mayorista",
-    "description": "Palmeras artificiales premium y soluciones de paisajismo tropical para hoteles, resorts y minoristas en todo el mundo.",
+    "title": "PalmGrass Pro | Fabricante de Cubiertas Sintéticas de Paja",
+    "description": "Fabricante de cubiertas sintéticas de paja directo de fábrica — paneles de palma, nipa, cadjan y cañizo para resorts, hoteles y villas. Mayorista y OEM.",
     "keywords": "césped artificial, paja sintética, mayorista B2B, paisajismo resort, palmeras artificiales"
   },
   "nav": {
@@ -36,8 +36,8 @@
     "viewAllProducts": "Ver todos"
   },
   "products": {
-    "title": "Productos",
-    "description": "Catálogo completo de palmas artificiales",
+    "title": "Paneles Sintéticos de Paja | PalmGrass Pro",
+    "description": "Paneles sintéticos de paja directo de fábrica — palmera, nipa, cadjan, cañizo y makuti. Opciones ignífugas, tallas OEM y precios mayoristas.",
     "filterCategory": "Categoría",
     "filterBrand": "Marca",
     "filterPrice": "Rango de precio",
@@ -62,7 +62,9 @@
     "tabSpecs": "Especificaciones",
     "tabInstallation": "Guía de instalación",
     "tabCertifications": "Certificaciones",
-    "noSpecs": "Sin especificaciones."
+    "noSpecs": "Sin especificaciones.",
+    "heading": "Paneles Sintéticos de Paja",
+    "listHeading": "Catálogo de Paneles de Paja Sintética"
   },
   "cbm": {
     "title": "Calculadora CBM y envío",
@@ -95,19 +97,21 @@
     "dragHint": "Arrastre para comparar"
   },
   "projects": {
-    "title": "Proyectos",
-    "description": "Instalaciones en todo el mundo",
-    "region": "Región"
+    "title": "Proyectos de Instalación de Paja | PalmGrass Pro",
+    "description": "Proyectos de instalación de paja en todo el mundo — resorts, hoteles, villas sobre el agua y parques temáticos. Casos reales de cubiertas de paja.",
+    "region": "Región",
+    "heading": "Proyectos de Instalación de Paja"
   },
   "blog": {
-    "title": "Blog y noticias",
-    "description": "Noticias del sector y actualizaciones",
+    "title": "Blog sobre Paja Artificial | PalmGrass Pro",
+    "description": "Blog sobre paja artificial — noticias, guías y consejos sobre cubiertas de paja sintética y palmeras artificiales de PalmGrass Pro.",
     "readMore": "Leer más",
-    "backToList": "Volver al blog"
+    "backToList": "Volver al blog",
+    "heading": "Blog sobre Paja Artificial"
   },
   "about": {
-    "title": "Nosotros",
-    "description": "Fabricante de paja sintética en Guangzhou — capacidad, certificaciones y exportación a resorts desde 2014.",
+    "title": "Sobre el Fabricante de Paja Sintética | PalmGrass Pro",
+    "description": "Sobre el fabricante de paja sintética PalmGrass Pro — fábrica en Guangzhou, capacidad, certificaciones y exportación a resorts desde 2014.",
     "keywords": "fabricante paja sintética, fábrica Guangzhou, paja ignífuga B1, exportación cubiertas",
     "founded": "Desde 2014 · Guangzhou, China",
     "legalName": "PalmGrass Pro Industrial Co., Ltd.",
@@ -148,11 +152,12 @@
     "addressLabel": "Dirección de fábrica",
     "emailLabel": "Email comercial",
     "phoneLabel": "Teléfono / WhatsApp",
-    "contactCtaButton": "Contactar exportación"
+    "contactCtaButton": "Contactar exportación",
+    "heading": "Sobre el Fabricante de Paja Sintética"
   },
   "contact": {
-    "title": "Contacto",
-    "description": "Contáctenos para pedidos mayoristas",
+    "title": "Contactar Fabricante de Cubiertas de Paja | PalmGrass Pro",
+    "description": "Contacte al fabricante de cubiertas de paja PalmGrass Pro para consultas mayoristas, pedidos personalizados y cotizaciones directas de fábrica.",
     "formTitle": "Enviar consulta",
     "name": "Nombre",
     "email": "Correo",
@@ -175,7 +180,8 @@
     "emailLabel": "Correo",
     "phoneLabel": "Teléfono",
     "addressLabel": "Dirección",
-    "chatWhatsApp": "WhatsApp"
+    "chatWhatsApp": "WhatsApp",
+    "heading": "Contactar Fabricante de Cubiertas de Paja"
   },
   "footer": {
     "quickLinks": "Enlaces",

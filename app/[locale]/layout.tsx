@@ -9,6 +9,8 @@ import { WhatsAppFloat } from '@/components/layout/whatsapp-float';
 import { RfqProvider } from '@/components/rfq/rfq-provider';
 import { ScrollProgressBar } from '@/components/motion/scroll-progress-bar';
 import { TranslateGuard } from '@/components/layout/translate-guard';
+import { JsonLd } from '@/components/seo/json-ld';
+import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '@/lib/metadata';
 import '@/app/globals.css';
 
 const inter = Inter({
@@ -39,7 +41,12 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} className={inter.variable} suppressHydrationWarning translate="no">
       <body className="min-h-screen font-sans antialiased" suppressHydrationWarning>
-        <NextIntlClientProvider messages={messages}>
+        {/* locale is explicit: the client provider otherwise falls back to the
+            default locale, which is how a Russian visitor got an English nav. */}
+        <NextIntlClientProvider messages={messages} locale={locale}>
+          {/* Site-wide entity graph: one Organization + one WebSite node. */}
+          <JsonLd data={buildOrganizationJsonLd()} />
+          <JsonLd data={buildWebSiteJsonLd(locale)} />
           <RfqProvider>
             <ScrollProgressBar />
             <Navbar />

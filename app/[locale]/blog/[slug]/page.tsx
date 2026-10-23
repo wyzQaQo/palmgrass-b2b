@@ -12,7 +12,7 @@ import { SITE_URL } from '@/lib/constants';
 import type { Locale } from '@/lib/types';
 
 export function generateStaticParams() {
-  const locales: Locale[] = ['en', 'ru', 'es'];
+  const locales: Locale[] = ['en', 'ru', 'es', 'it'];
   return locales.flatMap((locale) =>
     getAllBlogSlugs().map((slug) => ({ locale, slug }))
   );
@@ -60,7 +60,7 @@ export default async function BlogPostPage({
 
   const t = await getTranslations('blog');
   const loc = locale as Locale;
-  const content = getBlogContent(slug);
+  const content = getBlogContent(slug, locale);
   const title = getLocalized(post.title, loc);
   const description = getLocalized(post.excerpt, loc);
   const pageUrl = `${SITE_URL}/${locale}/blog/${slug}`;
