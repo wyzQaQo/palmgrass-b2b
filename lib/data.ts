@@ -55,7 +55,8 @@ function defaultInstallationGuide(): Product['installationGuide'] {
   return {
     en: `## Installation Overview\n\n1. Ensure roof pitch is 25°–45° for optimal drainage.\n2. Install battens at 30 cm centers perpendicular to rafters.\n3. Fix tiles with stainless screws; overlap rows by 12 cm.\n4. Seal ridge caps with UV-resistant adhesive.\n\nFull PDF drawings available upon order confirmation.`,
     ru: `## Монтаж\n\n1. Уклон кровли 25°–45°.\n2. Обрешётка с шагом 30 см.\n3. Крепление нержавеющими саморезами, нахлёст 12 см.\n4. Конёк с UV-клеем.\n\nPDF-чертежи после подтверждения заказа.`,
-    es: `## Instalación\n\n1. Pendiente 25°–45°.\n2. Rastreles cada 30 cm.\n3. Fijar con tornillos inox, solape 12 cm.\n4. Cumbrera con adhesivo UV.\n\nPlanos PDF tras confirmar pedido.`
+    es: `## Instalación\n\n1. Pendiente 25°–45°.\n2. Rastreles cada 30 cm.\n3. Fijar con tornillos inox, solape 12 cm.\n4. Cumbrera con adhesivo UV.\n\nPlanos PDF tras confirmar pedido.`,
+    it: `## Installazione\n\n1. Pendenza 25°–45°.\n2. Listelli ogni 30 cm.\n3. Fissare con viti inox, sovrapposizione 12 cm.\n4. Colmo con adesivo UV.\n\nDisegni PDF dopo conferma dell'ordine.`
   };
 }
 
@@ -66,12 +67,14 @@ function defaultCertifications(): Product['certifications'] {
       title: {
         en: 'Fire-Retardant Class B1',
         ru: 'Огнестойкость B1',
-        es: 'Ignífugo Clase B1'
+        es: 'Ignífugo Clase B1',
+        it: 'Ignifugo Classe B1'
       },
       description: {
         en: 'DIN 4102-1 Class B1 test report available. Suitable for commercial resort applications.',
         ru: 'Протокол DIN 4102-1 B1. Для коммерческих курортов.',
-        es: 'Informe DIN 4102-1 B1. Para resorts comerciales.'
+        es: 'Informe DIN 4102-1 B1. Para resorts comerciales.',
+        it: 'Rapporto di prova DIN 4102-1 B1. Adatto a resort commerciali.'
       }
     },
     {
@@ -79,21 +82,24 @@ function defaultCertifications(): Product['certifications'] {
       title: {
         en: 'UV Resistance Certificate',
         ru: 'Сертификат UV-стойкости',
-        es: 'Certificado resistencia UV'
+        es: 'Certificado resistencia UV',
+        it: 'Certificato resistenza UV'
       },
       description: {
         en: '5+ year accelerated UV aging test (ASTM G154). Color ΔE < 3 after 3000h.',
         ru: 'Ускоренное UV-старение 5+ лет (ASTM G154). ΔE < 3 после 3000 ч.',
-        es: 'Envejecimiento UV 5+ años (ASTM G154). ΔE < 3 tras 3000h.'
+        es: 'Envejecimiento UV 5+ años (ASTM G154). ΔE < 3 tras 3000h.',
+        it: 'Invecchiamento UV accelerato 5+ anni (ASTM G154). ΔE < 3 dopo 3000h.'
       }
     },
     {
       id: 'cert-iso',
-      title: { en: 'ISO 9001:2015', ru: 'ISO 9001:2015', es: 'ISO 9001:2015' },
+      title: { en: 'ISO 9001:2015', ru: 'ISO 9001:2015', es: 'ISO 9001:2015', it: 'ISO 9001:2015' },
       description: {
         en: 'Factory quality management system certified.',
         ru: 'Сертифицированная система менеджмента качества.',
-        es: 'Sistema de gestión de calidad certificado.'
+        es: 'Sistema de gestión de calidad certificado.',
+        it: 'Sistema di gestione della qualità certificato.'
       }
     }
   ];
@@ -130,6 +136,29 @@ export function getRelatedProducts(product: Product, limit = 4) {
   return products
     .filter((p) => p.categoryId === product.categoryId && p.id !== product.id)
     .slice(0, limit);
+}
+
+/**
+ * Products to cross-link from a detail page.
+ *
+ * Prefers the same category, then tops up from other categories so a thin
+ * category still yields 2-3 internal links. `excludeIds` keeps the list clear
+ * of products already rendered as cards on the same page. Deterministic
+ * ordering keeps the statically generated pages stable between builds.
+ */
+export function getSiblingProducts(
+  product: Product,
+  limit = 3,
+  excludeIds: string[] = []
+) {
+  const skip = new Set([product.id, ...excludeIds]);
+  const sameCategory = products.filter(
+    (p) => p.categoryId === product.categoryId && !skip.has(p.id)
+  );
+  const others = products.filter(
+    (p) => p.categoryId !== product.categoryId && !skip.has(p.id)
+  );
+  return [...sameCategory, ...others].slice(0, limit);
 }
 
 export function getFeaturedProjects(limit = 4) {

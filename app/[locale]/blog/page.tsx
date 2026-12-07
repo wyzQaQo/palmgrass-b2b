@@ -3,10 +3,11 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { blogPosts, getLocalized } from '@/lib/data';
 import { buildMetadata } from '@/lib/metadata';
+import { IndexGuide } from '@/components/sections/index-guide';
 import type { Locale } from '@/lib/types';
 
 export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }];
+  return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }, { locale: 'it' }];
 }
 
 export async function generateMetadata({
@@ -38,7 +39,7 @@ export default async function BlogPage({
     <div className="section-padding">
       <div className="container">
         <div className="mb-10">
-          <h1 className="mb-3 text-3xl font-bold md:text-4xl">{t('title')}</h1>
+          <h1 className="mb-3 text-3xl font-bold md:text-4xl">{t('heading')}</h1>
           <p className="text-muted-foreground">{t('description')}</p>
         </div>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -69,6 +70,9 @@ export default async function BlogPage({
           ))}
         </div>
       </div>
+      <IndexGuide namespace="blog" />
+      {/* The listing plus one guide block measured 226 words in en, 204 in ru. */}
+      <IndexGuide namespace="blog" slot="guide2" />
     </div>
   );
 }

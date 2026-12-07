@@ -1,34 +1,38 @@
 [
   {
     "id": "p-001",
-    "slug": "island-country-tropical-style-artificial-thatch-roofing-mate",
+    "slug": "island-country-tropical-artificial-thatch-roofing-material",
     "sku": "PG-TCH-001",
     "name": {
       "en": "Island Country Tropical Style Artificial Thatch Roofing Material",
-      "ru": "Island Country Tropical Style Artificial Thatch Roofing Material",
-      "es": "Island Country Tropical Style Artificial Thatch Roofing Material"
+      "ru": "Искусственная соломенная кровля для тропических островов",
+      "es": "Cubierta Sintética de Paja para Islas Tropicales",
+      "it": "Materiale di copertura in paglia sintetica stile tropicale da isola"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Island-country tropical synthetic thatch roofing for resorts and beach villas. UV-grade PE/nylon, 500x500mm panels, optional Class B1 fire rating, OEM sizes",
+      "ru": "Искусственная соломенная кровля для тропических островов — для резортов, пляжных вилл и палапа. УФ-стойкий PE/нейлон, панели 500x500 мм, класс B1, размеры OEM, оптом с завода.",
+      "es": "Cubierta sintética de paja para islas tropicales y resorts de playa. PE/nylon resistente a UV, paneles 500x500 mm, clase B1 opcional, tallas OEM, directo de fábrica.",
+      "it": "Copertura in paglia sintetica tropicale stile isola per resort e ville sul mare. PE/nylon grado UV, pannelli 500×500 mm."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this island country tropical style artificial thatch roofing material for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this island country tropical style artificial thatch roofing material for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this island country tropical style artificial thatch roofing material for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this island country tropical style artificial thatch roofing material for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questo materiale di copertura in paglia sintetica stile tropicale da isola per sviluppatori di resort, parchi a tema e reparti di procurement alberghiero. Profili da palma tropicale con aspetto naturale, resistenza ai raggi UV e opzioni ignifughe Classe B1. Ideale per tiki bar, palapa e ville balneari; imballaggio pronto per l'export con dati CBM."
     },
     "seoKeywords": {
-      "en": "synthetic thatch,island country tropical style artificial thatch roofing mate,B2B wholesale,fire retardant",
-      "ru": "искусственная солома,опт,island-country-tropical-style-artificial-thatch-roofing-mate",
-      "es": "techo sintético,mayorista,island-country-tropical-style-artificial-thatch-roofing-mate"
+      "en": "synthetic thatch,island country tropical artificial thatch roofing material,B2B wholesale,fire retardant",
+      "ru": "искусственная солома,опт,island-country-tropical-artificial-thatch-roofing-material",
+      "es": "techo sintético,mayorista,island-country-tropical-artificial-thatch-roofing-material",
+      "it": "paglia sintetica, copertura in paglia tropicale stile isola, all'ingrosso B2B, ignifuga, synthetic thatch island country"
     },
     "categoryId": "cat-palm",
     "brand": "PalmGrass",
     "priceMin": 10,
     "priceMax": 17,
     "images": [
-      "/images/products/island-country-tropical-style-artificial-thatch-roofing-mate.jpg"
+      "/images/products/island-country-tropical-artificial-thatch-roofing-material.jpg"
     ],
     "featured": true,
     "specs": [
@@ -36,36 +40,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -75,6 +85,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Island Country Tropical Thatch Roofing | PalmGrass Pro",
+      "ru": "Искусственная соломенная кровля для островов | PalmGrass Pro",
+      "es": "Cubierta Sintética de Paja para Islas Tropicales | PalmGrass",
+      "it": "Copertura in paglia tropicale da isola | PalmGrass Pro"
     }
   },
   {
@@ -83,23 +99,27 @@
     "sku": "PG-TCH-002",
     "name": {
       "en": "Overwater Villa Artificial Kajan Thatch Roof",
-      "ru": "Overwater Villa Artificial Kajan Thatch Roof",
-      "es": "Overwater Villa Artificial Kajan Thatch Roof"
+      "ru": "Искусственная кровля каджан для вилл над водой",
+      "es": "Cubierta de Paja Kajan Artificial para Villas sobre el Agua",
+      "it": "Copertura in paglia sintetica Kajan per ville sull'acqua"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Overwater villa kajan (cadjan) synthetic thatch roof panels for Maldives-style resorts. UV-stable PE/nylon, 500x500mm, salt-air resistant, OEM sizes",
+      "ru": "Соломенная кровля каджан для вилл над водой и резортов в стиле Мальдив. УФ-стойкий PE/нейлон, панели 500x500 мм, стойкость к морскому воздуху, размеры OEM.",
+      "es": "Paneles de cubierta de paja kajan para villas sobre el agua y resorts estilo Maldivas. PE/nylon estable a UV, 500x500 mm, resistente al aire salino, tallas OEM.",
+      "it": "Pannelli per coperture in paglia sintetica kajan (cadjan) per resort stile Maldive. PE/nylon stabile ai raggi UV."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this overwater villa artificial kajan thatch roof for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this overwater villa artificial kajan thatch roof for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this overwater villa artificial kajan thatch roof for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this overwater villa artificial kajan thatch roof for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questa copertura in paglia sintetica kajan per ville sull'acqua destinata a sviluppatori di resort, parchi a tema e imprese di ospitalità. La trama cadjan dello Sri Lanka è ricreata con fibre sintetiche resistenti ai raggi UV, per ville sull'acqua e eco-resort senza manutenzione della paglia naturale."
     },
     "seoKeywords": {
       "en": "synthetic thatch,overwater villa artificial kajan thatch roof,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,overwater-villa-artificial-kajan-thatch-roof",
-      "es": "techo sintético,mayorista,overwater-villa-artificial-kajan-thatch-roof"
+      "es": "techo sintético,mayorista,overwater-villa-artificial-kajan-thatch-roof",
+      "it": "paglia sintetica, copertura kajan per ville sull'acqua, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-cadjan",
     "brand": "PalmGrass",
@@ -114,36 +134,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -153,6 +179,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Overwater Villa Kajan Thatch Roof | PalmGrass Pro",
+      "ru": "Соломенная кровля каджан для вилл над водой | PalmGrass",
+      "es": "Cubierta de Paja Kajan para Villas sobre el Agua | PalmGrass",
+      "it": "Copertura Kajan per ville sull'acqua | PalmGrass Pro"
     }
   },
   {
@@ -161,23 +193,27 @@
     "sku": "PG-TCH-003",
     "name": {
       "en": "Palm Thatch Roof Covering manufacturer",
-      "ru": "Palm Thatch Roof Covering manufacturer",
-      "es": "Palm Thatch Roof Covering manufacturer"
+      "ru": "Производитель соломенной кровли из пальмы",
+      "es": "Fabricante de Cubierta de Techo de Paja de Palmera",
+      "it": "Produttore di coperture in paglia di palma"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Palm thatch roof covering manufactured factory-direct for wholesale buyers. UV-grade PE/nylon, 500x500mm panels, Class B1 flame retardant optional, OEM sizes",
+      "ru": "Производитель соломенной кровли из пальмы напрямую с завода для оптовых покупателей. УФ-стойкий PE/нейлон, панели 500x500 мм, класс B1, размеры и цвета OEM.",
+      "es": "Cubierta de techo de paja de palmera fabricada directo de fábrica para mayoristas. PE/nylon resistente a UV, paneles 500x500 mm, ignífugo clase B1, tallas y",
+      "it": "Coperture in paglia di palma prodotte direttamente in fabbrica per acquirenti all'ingrosso. PE/nylon grado UV, pannelli 500×500 mm."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this palm thatch roof covering manufacturer for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this palm thatch roof covering manufacturer for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this palm thatch roof covering manufacturer for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this palm thatch roof covering manufacturer for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro, produttore di coperture in paglia di palma, serve sviluppatori di resort, parchi a tema e contractor. Pannelli in profilo di palma con stabilità UV e classe B1 opzionale, forniti con imballaggio export-ready e supporto OEM per colori e dimensioni personalizzati."
     },
     "seoKeywords": {
       "en": "synthetic thatch,palm thatch roof covering manufacturer,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,palm-thatch-roof-covering-manufacturer",
-      "es": "techo sintético,mayorista,palm-thatch-roof-covering-manufacturer"
+      "es": "techo sintético,mayorista,palm-thatch-roof-covering-manufacturer",
+      "it": "paglia sintetica, produttore di coperture in paglia di palma, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-palm",
     "brand": "PalmGrass",
@@ -192,36 +228,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -231,38 +273,48 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Palm Thatch Roof Covering Manufacturer | PalmGrass Pro",
+      "ru": "Производитель соломенной кровли из пальмы | PalmGrass",
+      "es": "Fabricante de Cubierta de Paja de Palmera | PalmGrass Pro",
+      "it": "Produttore di coperture in paglia di palma | PalmGrass Pro"
     }
   },
   {
     "id": "p-004",
-    "slug": "plastic-thatch-roof-tiles-for-private-home-gazebo-constructi",
+    "slug": "plastic-thatch-roof-tiles-gazebo-construction-png",
     "sku": "PG-TCH-004",
     "name": {
       "en": "Plastic Thatch Roof Tiles for Private Home Gazebo Construction Papua New Guinea",
-      "ru": "Plastic Thatch Roof Tiles for Private Home Gazebo Construction Papua New Guinea",
-      "es": "Plastic Thatch Roof Tiles for Private Home Gazebo Construction Papua New Guinea"
+      "ru": "Пластиковые соломенные черепицы для частных домов и беседок",
+      "es": "Tejas de Paja Plástica para Casas y Gazebos",
+      "it": "Tegole in paglia plastica per gazebo domestici — Papua Nuova Guinea"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Plastic thatch roof tiles for private homes and garden gazebos, popular in Papua New Guinea and island markets. UV-grade PE/nylon, 500x500mm, easy install",
+      "ru": "Пластиковые соломенные черепицы для частных домов и садовых беседок. УФ-стойкий PE/нейлон, панели 500x500 мм, простая установка, оптовые цены с завода.",
+      "es": "Tejas de paja plástica para casas particulares y gazebos de jardín. PE/nylon resistente a UV, paneles 500x500 mm, instalación sencilla, precios mayoristas.",
+      "it": "Tegole in paglia plastica per abitazioni private e gazebo da giardino, molto diffuse in Papua Nuova Guinea e nei mercati insulari."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this plastic thatch roof tiles for private home gazebo construction papua new guinea for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this plastic thatch roof tiles for private home gazebo construction papua new guinea for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this plastic thatch roof tiles for private home gazebo construction papua new guinea for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this plastic thatch roof tiles for private home gazebo construction papua new guinea for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce queste tegole in paglia plastica per gazebo domestici e costruzioni private, particolarmente richieste in Papua Nuova Guinea e nei mercati insulari. Aspetto naturale di paglia con durevolezza sintetica, resistenti ai raggi UV e facili da installare su strutture leggere da giardino."
     },
     "seoKeywords": {
-      "en": "synthetic thatch,plastic thatch roof tiles for private home gazebo constructi,B2B wholesale,fire retardant",
-      "ru": "искусственная солома,опт,plastic-thatch-roof-tiles-for-private-home-gazebo-constructi",
-      "es": "techo sintético,mayorista,plastic-thatch-roof-tiles-for-private-home-gazebo-constructi"
+      "en": "synthetic thatch,plastic thatch roof tiles gazebo construction png,B2B wholesale,fire retardant",
+      "ru": "искусственная солома,опт,plastic-thatch-roof-tiles-gazebo-construction-png",
+      "es": "techo sintético,mayorista,plastic-thatch-roof-tiles-gazebo-construction-png",
+      "it": "paglia sintetica, tegole in paglia per gazebo, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-palm",
     "brand": "PalmGrass",
     "priceMin": 16,
     "priceMax": 26,
     "images": [
-      "/images/products/plastic-thatch-roof-tiles-for-private-home-gazebo-constructi.jpg"
+      "/images/products/plastic-thatch-roof-tiles-gazebo-construction-png.jpg"
     ],
     "featured": true,
     "specs": [
@@ -270,36 +322,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -309,6 +367,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Plastic Thatch Roof Tiles for Gazebo | PalmGrass Pro",
+      "ru": "Пластиковые соломенные черепицы для беседки | PalmGrass",
+      "es": "Tejas Sintéticas de Paja para Gazebo | PalmGrass Pro",
+      "it": "Tegole in paglia per gazebo | PalmGrass Pro"
     }
   },
   {
@@ -317,23 +381,27 @@
     "sku": "PG-TCH-005",
     "name": {
       "en": "Customizable Imitation Nipa Thatch Roof Panels",
-      "ru": "Customizable Imitation Nipa Thatch Roof Panels",
-      "es": "Customizable Imitation Nipa Thatch Roof Panels"
+      "ru": "Настраиваемые панели имитации соломенной кровли нипа",
+      "es": "Paneles Personalizables de Imitación de Paja Nipa",
+      "it": "Pannelli di copertura in paglia nipa imitazione personalizzabili"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Customizable imitation nipa thatch roof panels for tropical resorts and eco-lodges. UV-grade PE/nylon, 500x500mm, Class B1 optional, OEM sizes, factory-direct",
+      "ru": "Настраиваемые панели имитации кровли нипа для тропических резортов и эко-лоджей. УФ-стойкий PE/нейлон, 500x500 мм, класс B1 опционально, размеры OEM.",
+      "es": "Paneles personalizables de imitación de paja nipa para resorts tropicales y eco-lodges. PE/nylon resistente a UV, 500x500 mm, clase B1 opcional, tallas OEM.",
+      "it": "Pannelli in paglia nipa imitazione personalizzabili per resort tropicali ed eco-lodge. PE/nylon grado UV, 500×500 mm."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this customizable imitation nipa thatch roof panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this customizable imitation nipa thatch roof panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this customizable imitation nipa thatch roof panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this customizable imitation nipa thatch roof panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questi pannelli in paglia nipa imitazione personalizzabili per sviluppatori di resort, parchi a tema e imprese di ospitalità. Riproducono lo stile delle capanne nipa del Sud-Est asiatico con fibre sintetiche stabili ai raggi UV; personalizzazione OEM di colore e dimensioni disponibile."
     },
     "seoKeywords": {
       "en": "synthetic thatch,customizable imitation nipa thatch roof panels,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,customizable-imitation-nipa-thatch-roof-panels",
-      "es": "techo sintético,mayorista,customizable-imitation-nipa-thatch-roof-panels"
+      "es": "techo sintético,mayorista,customizable-imitation-nipa-thatch-roof-panels",
+      "it": "paglia sintetica, pannelli in paglia nipa, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-nipa",
     "brand": "PalmGrass",
@@ -348,36 +416,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -387,6 +461,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Nipa Thatch Roof Panels | PalmGrass Pro",
+      "ru": "Панели соломенной кровли нипа | PalmGrass Pro",
+      "es": "Paneles de Cubierta de Paja Nipa | PalmGrass Pro",
+      "it": "Pannelli in paglia nipa | PalmGrass Pro"
     }
   },
   {
@@ -395,23 +475,27 @@
     "sku": "PG-TCH-006",
     "name": {
       "en": "Artificial palm leaf thatch panels",
-      "ru": "Artificial palm leaf thatch panels",
-      "es": "Artificial palm leaf thatch panels"
+      "ru": "Искусственные панели кровли из пальмовых листьев",
+      "es": "Paneles Sintéticos de Hojas de Palmera",
+      "it": "Pannelli in foglie di palma artificiali"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Artificial palm leaf thatch panels with a natural frond look for villas and resorts. UV-grade PE/nylon, 500x500mm, fire-retardant optional, OEM sizes",
+      "ru": "Искусственные панели кровли из пальмовых листьев с естественным видом для вилл и резортов. УФ-стойкий PE/нейлон, 500x500 мм, огнестойкость опционально, OEM.",
+      "es": "Paneles sintéticos de hojas de palmera con aspecto natural para villas y resorts. PE/nylon resistente a UV, 500x500 mm, ignífugo opcional, tallas OEM.",
+      "it": "Pannelli in foglie di palma artificiali dall'aspetto naturale per ville e resort. PE/nylon grado UV, 500×500 mm."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this artificial palm leaf thatch panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this artificial palm leaf thatch panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this artificial palm leaf thatch panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this artificial palm leaf thatch panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questi pannelli in foglie di palma artificiali per ville, resort e strutture di ospitalità. Foglie dalla resa naturale, resistenti ai raggi UV e con classe B1 opzionale; ideali per pergole, palapa e tetti di ville in stile tropicale."
     },
     "seoKeywords": {
       "en": "synthetic thatch,artificial palm leaf thatch panels,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,artificial-palm-leaf-thatch-panels",
-      "es": "techo sintético,mayorista,artificial-palm-leaf-thatch-panels"
+      "es": "techo sintético,mayorista,artificial-palm-leaf-thatch-panels",
+      "it": "paglia sintetica, pannelli in foglie di palma artificiali, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-palm",
     "brand": "PalmGrass",
@@ -426,36 +510,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -465,38 +555,48 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Artificial Palm Leaf Thatch Panels | PalmGrass Pro",
+      "ru": "Искусственные панели кровли из пальмовых листьев | PalmGrass",
+      "es": "Paneles Sintéticos de Hojas de Palmera | PalmGrass Pro",
+      "it": "Pannelli in foglie di palma artificiali | PalmGrass Pro"
     }
   },
   {
     "id": "p-007",
-    "slug": "plastic-coconut-thatch-roof-products-be-customized-for-your-",
+    "slug": "custom-plastic-coconut-thatch-roof-resort-seaview-villa",
     "sku": "PG-TCH-007",
     "name": {
       "en": "Plastic Coconut Thatch Roof Products Be Customized for Your Resort Seaview Villa",
-      "ru": "Plastic Coconut Thatch Roof Products Be Customized for Your Resort Seaview Villa",
-      "es": "Plastic Coconut Thatch Roof Products Be Customized for Your Resort Seaview Villa"
+      "ru": "Пластиковая соломенная кровля из кокоса",
+      "es": "Cubierta Sintética de Paja de Coco",
+      "it": "Prodotti in paglia di cocco personalizzabili per ville vista mare dei resort"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Custom plastic coconut thatch roof products for resort seaview villas. UV-grade PE/nylon, 500x500mm panels, salt-air and moisture resistant, OEM sizes",
+      "ru": "Пластиковая соломенная кровля из кокоса для приморских вилл резортов. УФ-стойкий PE/нейлон, панели 500x500 мм, стойкость к влаге и соли, размеры OEM.",
+      "es": "Cubierta sintética de paja de coco personalizable para villas con vista al mar. PE/nylon resistente a UV, paneles 500x500 mm, resistente a sal y humedad, tallas OEM.",
+      "it": "Prodotti su misura in paglia di cocco per ville vista mare dei resort. PE/nylon grado UV, pannelli 500×500 mm."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this plastic coconut thatch roof products be customized for your resort seaview villa for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this plastic coconut thatch roof products be customized for your resort seaview villa for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this plastic coconut thatch roof products be customized for your resort seaview villa for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this plastic coconut thatch roof products be customized for your resort seaview villa for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questi prodotti in paglia di cocco personalizzabili per ville vista mare dei resort. Riproducono la trama makuti/paglia di cocco dell'Africa orientale, con resistenza alla salsedine e ai raggi UV; personalizzazione completa per progetti di lusso."
     },
     "seoKeywords": {
-      "en": "synthetic thatch,plastic coconut thatch roof products be customized for your ,B2B wholesale,fire retardant",
-      "ru": "искусственная солома,опт,plastic-coconut-thatch-roof-products-be-customized-for-your-",
-      "es": "techo sintético,mayorista,plastic-coconut-thatch-roof-products-be-customized-for-your-"
+      "en": "synthetic thatch,custom plastic coconut thatch roof resort seaview villa,B2B wholesale,fire retardant",
+      "ru": "искусственная солома,опт,custom-plastic-coconut-thatch-roof-resort-seaview-villa",
+      "es": "techo sintético,mayorista,custom-plastic-coconut-thatch-roof-resort-seaview-villa",
+      "it": "paglia sintetica, paglia di cocco personalizzabile, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-palm",
     "brand": "PalmGrass",
     "priceMin": 12,
     "priceMax": 20,
     "images": [
-      "/images/products/plastic-coconut-thatch-roof-products-be-customized-for-your-.jpg"
+      "/images/products/custom-plastic-coconut-thatch-roof-resort-seaview-villa.jpg"
     ],
     "featured": true,
     "specs": [
@@ -504,36 +604,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -543,38 +649,48 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Plastic Coconut Thatch Roof | PalmGrass Pro",
+      "ru": "Пластиковая соломенная кровля из кокоса | PalmGrass Pro",
+      "es": "Cubierta Sintética de Paja de Coco | PalmGrass Pro",
+      "it": "Copertura in paglia di cocco | PalmGrass Pro"
     }
   },
   {
     "id": "p-008",
-    "slug": "resort-hotel-villa-tiki-hut-fire-retardant-artificial-palm-t",
+    "slug": "resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels",
     "sku": "PG-TCH-008",
     "name": {
       "en": "Resort Hotel Villa Tiki Hut Fire Retardant Artificial Palm Thatch Roofing Panels",
-      "ru": "Resort Hotel Villa Tiki Hut Fire Retardant Artificial Palm Thatch Roofing Panels",
-      "es": "Resort Hotel Villa Tiki Hut Fire Retardant Artificial Palm Thatch Roofing Panels"
+      "ru": "Огнезащитная соломенная кровля для тики-хат",
+      "es": "Cubierta de Paja Ignífuga para Tiki Hut",
+      "it": "Pannelli ignifughi in paglia di palma artificiale per resort, hotel e capanne tiki"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Fire-retardant artificial palm thatch roofing panels for resort hotels, villas and tiki huts. Class B1 flame retardant, UV-grade PE/nylon, 500x500mm, OEM",
+      "ru": "Огнезащитная соломенная кровля для тики-хат, отелей и вилл. Класс B1, УФ-стойкий PE/нейлон, панели 500x500 мм, размеры OEM, цена с завода.",
+      "es": "Cubierta de paja ignífuga para tiki hut, hoteles y villas. Clase B1, PE/nylon resistente a UV, paneles 500x500 mm, tallas OEM, precio mayorista.",
+      "it": "Pannelli ignifughi in paglia di palma artificiale per resort, hotel, ville e capanne tiki. Classe B1, PE/nylon grado UV."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this resort hotel villa tiki hut fire retardant artificial palm thatch roofing panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this resort hotel villa tiki hut fire retardant artificial palm thatch roofing panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this resort hotel villa tiki hut fire retardant artificial palm thatch roofing panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this resort hotel villa tiki hut fire retardant artificial palm thatch roofing panels for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questi pannelli ignifughi in paglia di palma artificiale per resort, hotel, ville e capanne tiki. Formulazione ritardante di fiamma Classe B1 per ambienti di ospitalità e luoghi pubblici, con pigmenti stabili ai raggi UV per un uso prolungato all'aperto."
     },
     "seoKeywords": {
-      "en": "synthetic thatch,resort hotel villa tiki hut fire retardant artificial palm t,B2B wholesale,fire retardant",
-      "ru": "искусственная солома,опт,resort-hotel-villa-tiki-hut-fire-retardant-artificial-palm-t",
-      "es": "techo sintético,mayorista,resort-hotel-villa-tiki-hut-fire-retardant-artificial-palm-t"
+      "en": "synthetic thatch,resort hotel tiki hut fire retardant palm thatch panels,B2B wholesale,fire retardant",
+      "ru": "искусственная солома,опт,resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels",
+      "es": "techo sintético,mayorista,resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels",
+      "it": "paglia sintetica, capanna tiki ignifuga, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-palm",
     "brand": "PalmGrass",
     "priceMin": 14,
     "priceMax": 23,
     "images": [
-      "/images/products/resort-hotel-villa-tiki-hut-fire-retardant-artificial-palm-t.jpg"
+      "/images/products/resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels.jpg"
     ],
     "featured": true,
     "specs": [
@@ -582,36 +698,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -621,6 +743,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Fire Retardant Tiki Hut Thatch Roofing | PalmGrass Pro",
+      "ru": "Огнезащитная соломенная кровля для тики-хат | PalmGrass",
+      "es": "Cubierta de Paja Ignífuga para Tiki Hut | PalmGrass Pro",
+      "it": "Copertura ignifuga per capanne tiki | PalmGrass Pro"
     }
   },
   {
@@ -629,23 +757,27 @@
     "sku": "PG-TCH-009",
     "name": {
       "en": "Zoo Park Artificial Nipa Hut Thatch Roof Manufacturer",
-      "ru": "Zoo Park Artificial Nipa Hut Thatch Roof Manufacturer",
-      "es": "Zoo Park Artificial Nipa Hut Thatch Roof Manufacturer"
+      "ru": "Производитель соломенной кровли нипа для зоопарков и парков",
+      "es": "Fabricante de Cubierta de Paja Nipa para Zoológicos y Parques",
+      "it": "Produttore di coperture in paglia nipa per parchi zoologici e parchi a tema"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Artificial nipa hut thatch roof manufacturer for zoo parks and theme parks. UV-grade PE/nylon, 500x500mm panels, Class B1 optional, OEM sizes, factory-direct",
+      "ru": "Производитель искусственной соломенной кровли нипа для зоопарков и тематических парков. УФ-стойкий PE/нейлон, панели 500x500 мм, класс B1, размеры OEM.",
+      "es": "Fabricante de cubierta de paja nipa artificial para zoológicos y parques temáticos. PE/nylon resistente a UV, paneles 500x500 mm, clase B1 opcional, tallas OEM.",
+      "it": "Produttore di coperture in paglia nipa artificiale per parchi zoologici e parchi a tema. PE/nylon grado UV, 500×500 mm."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this zoo park artificial nipa hut thatch roof manufacturer for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this zoo park artificial nipa hut thatch roof manufacturer for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this zoo park artificial nipa hut thatch roof manufacturer for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this zoo park artificial nipa hut thatch roof manufacturer for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro, produttore di coperture in paglia nipa per parchi zoologici e parchi a tema, fornisce capanne e strutture in stile nipa con fibre sintetiche resistenti ai raggi UV e manutenzione minima. Ideale per attrazioni all'aperto ad alto traffico."
     },
     "seoKeywords": {
       "en": "synthetic thatch,zoo park artificial nipa hut thatch roof manufacturer,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,zoo-park-artificial-nipa-hut-thatch-roof-manufacturer",
-      "es": "techo sintético,mayorista,zoo-park-artificial-nipa-hut-thatch-roof-manufacturer"
+      "es": "techo sintético,mayorista,zoo-park-artificial-nipa-hut-thatch-roof-manufacturer",
+      "it": "paglia sintetica, capanna nipa per parchi, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-nipa",
     "brand": "PalmGrass",
@@ -660,36 +792,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -699,6 +837,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Nipa Hut Thatch Roof Manufacturer | PalmGrass Pro",
+      "ru": "Производитель кровли нипа для зоопарков | PalmGrass Pro",
+      "es": "Fabricante de Paja Nipa para Zoológicos | PalmGrass Pro",
+      "it": "Produttore di coperture in paglia nipa | PalmGrass Pro"
     }
   },
   {
@@ -707,23 +851,27 @@
     "sku": "PG-TCH-010",
     "name": {
       "en": "Fireproof Synthetic Safari Thatched Roof Covering For Shed",
-      "ru": "Fireproof Synthetic Safari Thatched Roof Covering For Shed",
-      "es": "Fireproof Synthetic Safari Thatched Roof Covering For Shed"
+      "ru": "Огнестойкое синтетическое покрытие соломенной кровли сафари для навесов",
+      "es": "Cubierta Sintética de Paja Safari Resistente al Fuego para Cobertizos",
+      "it": "Copertura in paglia sintetica safari ignifuga per capanni"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Fireproof synthetic safari thatch roof covering for sheds and safari lodges. Class B1 flame-retardant reed-look panels, UV-grade PE/nylon, 500x500mm, OEM",
+      "ru": "Огнестойкое синтетическое покрытие соломенной кровли в стиле сафари для навесов и лоджей. Панели класса B1, УФ-стойкий PE/нейлон, 500x500 мм, размеры OEM.",
+      "es": "Cubierta sintética de paja safari resistente al fuego para cobertizos y lodges. Paneles ignífugos clase B1, PE/nylon resistente a UV, 500x500 mm, tallas OEM.",
+      "it": "Copertura in paglia sintetica safari ignifuga per capanni e lodge safari. Classe B1, aspetto canna, PE grado UV."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this fireproof synthetic safari thatched roof covering for shed for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this fireproof synthetic safari thatched roof covering for shed for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this fireproof synthetic safari thatched roof covering for shed for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this fireproof synthetic safari thatched roof covering for shed for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questa copertura in paglia sintetica safari ignifuga per capanni, lodge safari e strutture a tema. Aspetto canna (reed) con resistenza al fuoco Classe B1, adatta a capanni da giardino, strutture per eventi e lodge in stile africano."
     },
     "seoKeywords": {
       "en": "synthetic thatch,fireproof synthetic safari thatched roof covering for shed,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,fireproof-synthetic-safari-thatched-roof-covering-for-shed",
-      "es": "techo sintético,mayorista,fireproof-synthetic-safari-thatched-roof-covering-for-shed"
+      "es": "techo sintético,mayorista,fireproof-synthetic-safari-thatched-roof-covering-for-shed",
+      "it": "paglia sintetica, copertura safari ignifuga, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-reed",
     "brand": "PalmGrass",
@@ -738,36 +886,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -777,6 +931,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Fireproof Synthetic Safari Thatch Roof | PalmGrass Pro",
+      "ru": "Огнестойкое синтетическое покрытие соломы | PalmGrass Pro",
+      "es": "Cubierta de Paja Safari Resistente al Fuego | PalmGrass Pro",
+      "it": "Copertura safari ignifuga | PalmGrass Pro"
     }
   },
   {
@@ -785,23 +945,27 @@
     "sku": "PG-TCH-011",
     "name": {
       "en": "Modern Looking Garden Gazebo Thatch Roofing",
-      "ru": "Modern Looking Garden Gazebo Thatch Roofing",
-      "es": "Modern Looking Garden Gazebo Thatch Roofing"
+      "ru": "Соломенная кровля садовой беседки",
+      "es": "Cubierta de Paja Moderna para Gazebos de Jardín",
+      "it": "Copertura in paglia per gazebo da giardino dall'aspetto moderno"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Modern garden gazebo thatch roofing with a clean contemporary look. UV-grade PE/nylon, 500x500mm panels, easy installation, fire-retardant optional, OEM sizes",
+      "ru": "Соломенная кровля садовой беседки с современным дизайном. УФ-стойкий PE/нейлон, панели 500x500 мм, простая установка, огнестойкость опционально, размеры OEM.",
+      "es": "Cubierta de paja moderna para gazebos de jardín con aspecto contemporáneo. PE/nylon resistente a UV, paneles 500x500 mm, instalación sencilla, ignífugo",
+      "it": "Copertura in paglia per gazebo da giardino dal look contemporaneo. PE/nylon grado UV, pannelli 500×500 mm, facile installazione."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this modern looking garden gazebo thatch roofing for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this modern looking garden gazebo thatch roofing for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this modern looking garden gazebo thatch roofing for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this modern looking garden gazebo thatch roofing for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questa copertura in paglia per gazebo da giardino dall'aspetto moderno per proprietari di ville, contractor e imprese di ospitalità. Design pulito e contemporaneo con la durevolezza della fibra sintetica, resistente ai raggi UV e all'acqua."
     },
     "seoKeywords": {
       "en": "synthetic thatch,modern looking garden gazebo thatch roofing,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,modern-looking-garden-gazebo-thatch-roofing",
-      "es": "techo sintético,mayorista,modern-looking-garden-gazebo-thatch-roofing"
+      "es": "techo sintético,mayorista,modern-looking-garden-gazebo-thatch-roofing",
+      "it": "paglia sintetica, copertura gazebo moderno, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-palm",
     "brand": "PalmGrass",
@@ -816,36 +980,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -855,6 +1025,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Garden Gazebo Thatch Roofing | PalmGrass Pro",
+      "ru": "Соломенная кровля садовой беседки | PalmGrass Pro",
+      "es": "Cubierta de Paja para Gazebo de Jardín | PalmGrass Pro",
+      "it": "Copertura in paglia per gazebo da giardino | PalmGrass Pro"
     }
   },
   {
@@ -863,23 +1039,27 @@
     "sku": "PG-TCH-012",
     "name": {
       "en": "Long Lifespan Synthetic Patio Thatch Roof Designs",
-      "ru": "Long Lifespan Synthetic Patio Thatch Roof Designs",
-      "es": "Long Lifespan Synthetic Patio Thatch Roof Designs"
+      "ru": "Долговечная синтетическая соломенная кровля для патио",
+      "es": "Diseños de Cubierta de Paja Sintética de Larga Vida para Patios",
+      "it": "Design di coperture in paglia sintetica per patio a lunga durata"
     },
     "shortDescription": {
-      "en": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "ru": "Export-grade synthetic thatch panel from PalmGrass Pro factory.",
-      "es": "Export-grade synthetic thatch panel from PalmGrass Pro factory."
+      "en": "Long-lifespan synthetic patio thatch roof designs built for outdoor durability. UV-grade PE/nylon, 500x500mm panels, fade and weather resistant, OEM sizes",
+      "ru": "Долговечная синтетическая соломенная кровля для патио. УФ-стойкий PE/нейлон, панели 500x500 мм, стойкость к выцветанию и погоде, размеры OEM.",
+      "es": "Diseños de cubierta de paja sintética de larga vida para patios. PE/nylon resistente a UV, paneles 500x500 mm, resistente al desvanecimiento y clima, tallas",
+      "it": "Design di coperture in paglia sintetica a lunga durata per patio esterni. PE/nylon grado UV, pannelli 500×500 mm."
     },
     "description": {
       "en": "PalmGrass Pro manufactures this long lifespan synthetic patio thatch roof designs for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
       "ru": "PalmGrass Pro manufactures this long lifespan synthetic patio thatch roof designs for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
-      "es": "PalmGrass Pro manufactures this long lifespan synthetic patio thatch roof designs for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support."
+      "es": "PalmGrass Pro manufactures this long lifespan synthetic patio thatch roof designs for resort developers, theme parks, and hospitality contractors worldwide. UV-stabilized PE/nylon blend, optional Class B1 fire-retardant treatment, and OEM sizes for villas, palapas, tiki huts, and pergolas. Factory-direct MOQ, technical drawings, and 24h quotation support.",
+      "it": "PalmGrass Pro produce questi design di coperture in paglia sintetica per patio a lunga durata, progettati per resistere all'esterno. 8-15+ anni di vita utile con materiali stabilizzati ai raggi UV, aspetto naturale della paglia e bassissima manutenzione."
     },
     "seoKeywords": {
       "en": "synthetic thatch,long lifespan synthetic patio thatch roof designs,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,long-lifespan-synthetic-patio-thatch-roof-designs",
-      "es": "techo sintético,mayorista,long-lifespan-synthetic-patio-thatch-roof-designs"
+      "es": "techo sintético,mayorista,long-lifespan-synthetic-patio-thatch-roof-designs",
+      "it": "paglia sintetica, coperture patio durevoli, all'ingrosso B2B, ignifuga"
     },
     "categoryId": "cat-palm",
     "brand": "PalmGrass",
@@ -894,36 +1074,42 @@
         "label": {
           "en": "Panel Size",
           "ru": "Размер",
-          "es": "Tamaño"
+          "es": "Tamaño",
+          "it": "Dimensione pannello"
         },
         "value": {
           "en": "500×500 mm (custom OEM)",
           "ru": "500×500 мм",
-          "es": "500×500 mm"
+          "es": "500×500 mm",
+          "it": "500×500 mm (OEM personalizzato)"
         }
       },
       {
         "label": {
           "en": "Material",
           "ru": "Материал",
-          "es": "Material"
+          "es": "Material",
+          "it": "Materiale"
         },
         "value": {
           "en": "UV-grade PE / nylon",
           "ru": "ПЭ / нейлон",
-          "es": "PE / nailon"
+          "es": "PE / nailon",
+          "it": "PE/nylon resistente ai raggi UV"
         }
       },
       {
         "label": {
           "en": "Fire Rating",
           "ru": "Огнестойкость",
-          "es": "Ignífugo"
+          "es": "Ignífugo",
+          "it": "Reazione al fuoco"
         },
         "value": {
           "en": "Class B1 optional",
           "ru": "Класс B1 опция",
-          "es": "Clase B1 opcional"
+          "es": "Clase B1 opcional",
+          "it": "Classe B1 opzionale"
         }
       }
     ],
@@ -933,6 +1119,12 @@
       "heightCm": 38,
       "weightKg": 12,
       "piecesPerCarton": 10
+    },
+    "seoTitle": {
+      "en": "Long Lifespan Synthetic Patio Thatch Roof | PalmGrass Pro",
+      "ru": "Долговечная соломенная кровля для патио | PalmGrass Pro",
+      "es": "Cubierta de Paja Sintética Duradera para Patio | PalmGrass",
+      "it": "Coperture in paglia per patio durevoli | PalmGrass Pro"
     }
   }
 ]

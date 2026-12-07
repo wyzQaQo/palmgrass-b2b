@@ -11,7 +11,7 @@ import { buildMetadata } from '@/lib/metadata';
 import type { Locale } from '@/lib/types';
 
 export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }];
+  return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }, { locale: 'it' }];
 }
 
 export async function generateMetadata({
