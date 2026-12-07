@@ -34,7 +34,7 @@ export function ProductCard({ product, locale }: ProductCardProps) {
           <Badge className="absolute left-3 top-3 bg-brand-ocean text-white">Featured</Badge>
         )}
       </Link>
-      <div className="flex flex-1 flex-col p-4">
+      <div className="flex flex-1 flex-col bg-gradient-to-b from-sky-50/70 via-white/70 to-white p-4">
         <p className="mb-1 text-xs text-muted-foreground">{product.sku}</p>
         <h3 className="mb-2 line-clamp-2 text-sm font-semibold">
           <Link href={`/products/${product.slug}`} className="hover:text-brand-ocean">
