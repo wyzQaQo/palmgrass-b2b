@@ -8,7 +8,7 @@ import { buildMetadata } from '@/lib/metadata';
 import type { Locale } from '@/lib/types';
 
 export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }];
+  return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }, { locale: 'it' }];
 }
 
 export async function generateMetadata({
@@ -49,7 +49,7 @@ export default async function ProductsPage({
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'ItemList',
-            name: t('h1'),
+            name: t('heading'),
             description: t('description'),
             numberOfItems: products.length,
             itemListElement: products.map((p, i) => ({
@@ -69,7 +69,7 @@ export default async function ProductsPage({
             '@type': 'BreadcrumbList',
             itemListElement: [
               { '@type': 'ListItem', position: 1, name: 'Home', item: `/${locale}` },
-              { '@type': 'ListItem', position: 2, name: t('h1'), item: `/${locale}/products` }
+              { '@type': 'ListItem', position: 2, name: t('heading'), item: `/${locale}/products` }
             ]
           })
         }}
@@ -88,7 +88,7 @@ export default async function ProductsPage({
 
       {/* The H1 used to be the bare nav label "Products" ("Productos",
               "Продукция"), which gives a crawler no category signal at all. */}
-      <ProductsHero title={t('h1')} description={t('description')} />
+      <ProductsHero title={t('heading')} description={t('description')} />
 
       <div className="container w-full max-w-screen-2xl py-10 md:py-14">
         <div className="flex w-full flex-col gap-8 xl:flex-row xl:items-start">

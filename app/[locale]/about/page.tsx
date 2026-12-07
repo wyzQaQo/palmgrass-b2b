@@ -5,7 +5,7 @@ import { AboutPageContent } from '@/components/about/about-page-content';
 import type { Locale } from '@/lib/types';
 
 export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }];
+  return [{ locale: 'en' }, { locale: 'ru' }, { locale: 'es' }, { locale: 'it' }];
 }
 
 export async function generateMetadata({
@@ -38,7 +38,7 @@ export default async function AboutPage({
       <AboutHero
         founded={t('founded')}
         legalName={t('legalName')}
-        title={t('h1')}
+        title={t('heading')}
         description={t('description')}
       />
       <AboutPageContent locale={locale as Locale} />
