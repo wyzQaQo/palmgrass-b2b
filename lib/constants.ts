@@ -7,7 +7,10 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
   (process.env.NODE_ENV === 'production' ? 'https://100tiki.com' : 'http://localhost:3000');
 export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '8617843803954';
-export const CONTACT_EMAIL = process.env.CONTACT_EMAIL || 'sales@palmgrasspro.com';
+// Production builds deployed before 2026-12-14 baked CONTACT_EMAIL=sales@100tiki.com
+// via the build environment; keep that address as the fallback so a plain build
+// (no env) still matches the live contact shown in footer / JSON-LD / contact page.
+export const CONTACT_EMAIL = process.env.CONTACT_EMAIL || 'sales@100tiki.com';
 export const CONTACT_PHONE = '+86 178 4380 3954';
 export const CONTACT_ADDRESS = 'No. 88 Industrial Park Road, Guangzhou, Guangdong, China';
 export const PRODUCTS_PER_PAGE = 12;
