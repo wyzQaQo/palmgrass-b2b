@@ -7,7 +7,7 @@ import { QuoteButton } from '@/components/rfq/quote-button';
 import { Badge } from '@/components/ui/badge';
 import { SpotlightCard } from '@/components/effects/spotlight-card';
 import { getLocalized } from '@/lib/data';
-import { formatPrice } from '@/lib/utils';
+import { cn, formatPrice } from '@/lib/utils';
 import type { Locale, Product } from '@/lib/types';
 
 interface ProductCardProps {
@@ -18,16 +18,29 @@ interface ProductCardProps {
 export function ProductCard({ product, locale }: ProductCardProps) {
   const t = useTranslations('products');
   const name = getLocalized(product.name, locale);
+  const alt = product.imageAlt ? getLocalized(product.imageAlt, locale) : name;
   const image = product.images[0] ?? '/images/hero/hero-1.jpg';
+  const whiteBackdrop = product.imageBackdrop === 'white';
 
   return (
     <SpotlightCard className="product-card-hover flex h-full flex-col">
-      <Link href={`/products/${product.slug}`} className="group relative aspect-[4/3] overflow-hidden">
+      <Link
+        href={`/products/${product.slug}`}
+        className={cn(
+          'group relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-sky-50 via-white to-amber-50',
+          whiteBackdrop && 'from-sky-200 via-sky-50 to-amber-50'
+        )}
+      >
         <Image
           src={image}
-          alt={name}
+          alt={alt}
           fill
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
+          className={cn(
+            'object-cover transition-transform duration-500 group-hover:scale-105',
+            // White-background studio shots are multiplied onto the sky/sand
+            // backdrop, so the white becomes the page tint instead of a harsh box.
+            whiteBackdrop && 'mix-blend-multiply'
+          )}
           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 33vw, 25vw"
         />
         {product.featured && (
