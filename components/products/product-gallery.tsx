@@ -7,19 +7,28 @@ import { cn } from '@/lib/utils';
 interface ProductGalleryProps {
   images: string[];
   alt: string;
+  imageBackdrop?: 'white';
 }
 
-export function ProductGallery({ images, alt }: ProductGalleryProps) {
+export function ProductGallery({ images, alt, imageBackdrop }: ProductGalleryProps) {
   const [active, setActive] = useState(0);
+  const whiteBackdrop = imageBackdrop === 'white';
 
   return (
     <div className="space-y-4">
-      <div className="relative aspect-square overflow-hidden rounded-lg bg-secondary">
+      <div
+        className={cn(
+          'relative aspect-square overflow-hidden rounded-lg',
+          whiteBackdrop
+            ? 'bg-gradient-to-br from-sky-200 via-sky-50 to-amber-50'
+            : 'bg-secondary'
+        )}
+      >
         <Image
           src={images[active]!}
           alt={alt}
           fill
-          className="object-cover"
+          className={cn('object-cover', whiteBackdrop && 'mix-blend-multiply')}
           sizes="(max-width: 1024px) 100vw, 50vw"
           priority
         />

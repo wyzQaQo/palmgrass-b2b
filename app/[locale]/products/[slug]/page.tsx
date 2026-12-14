@@ -273,7 +273,11 @@ export default async function ProductDetailPage({
 
         <div className="grid gap-10 lg:grid-cols-2">
           <div className="space-y-8">
-            <ProductGallery images={product.images} alt={name} />
+            <ProductGallery
+              images={product.images}
+              alt={product.imageAlt ? getLocalized(product.imageAlt, loc) : name}
+              imageBackdrop={product.imageBackdrop}
+            />
           </div>
 
           <div>

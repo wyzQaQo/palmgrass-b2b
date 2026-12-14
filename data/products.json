@@ -34,6 +34,12 @@
     "images": [
       "/images/products/island-country-tropical-artificial-thatch-roofing-material.jpg"
     ],
+    "imageAlt": {
+      "en": "Island-country tropical style artificial thatch roof with UV-stable synthetic palm panels for beach villas and resorts",
+      "ru": "Искусственная соломенная кровля в тропическом островном стиле — УФ-стойкие синтетические панели для пляжных вилл и резортов",
+      "es": "Cubierta sintética de paja de estilo tropical isleño con paneles sintéticos resistentes a UV para villas de playa y resorts",
+      "it": "Copertura in paglia sintetica in stile tropicale da isola con pannelli sintetici resistenti ai raggi UV per ville sul mare e resort"
+    },
     "featured": true,
     "specs": [
       {
@@ -128,6 +134,12 @@
     "images": [
       "/images/products/overwater-villa-artificial-kajan-thatch-roof.jpg"
     ],
+    "imageAlt": {
+      "en": "Overwater villa roof clad in artificial kajan (cadjan) thatch — UV-stable synthetic panels for Maldives-style lagoon resorts",
+      "ru": "Кровля виллы над водой из искусственной соломенной кровли каджан — УФ-стойкие синтетические панели для резортов в стиле Мальдив",
+      "es": "Techo de villa sobre el agua con paja kajan (cadjan) artificial — paneles sintéticos estables a UV para resorts estilo Maldivas",
+      "it": "Tetto di villa sull'acqua con paglia kajan (cadjan) sintetica — pannelli sintetici stabili ai raggi UV per resort stile Maldive"
+    },
     "featured": true,
     "specs": [
       {
@@ -222,6 +234,12 @@
     "images": [
       "/images/products/palm-thatch-roof-covering-manufacturer.jpg"
     ],
+    "imageAlt": {
+      "en": "Palm thatch roof covering made of UV-grade synthetic palm panels, supplied factory-direct for wholesale resort projects",
+      "ru": "Соломенная кровля из пальмы из УФ-стойких синтетических панелей — прямые заводские поставки для оптовых проектов",
+      "es": "Cubierta de techo de paja de palmera con paneles sintéticos de grado UV, suministrada directo de fábrica para proyectos mayoristas",
+      "it": "Copertura in paglia di palma con pannelli sintetici di grado UV, fornita direttamente dalla fabbrica per progetti all'ingrosso"
+    },
     "featured": true,
     "specs": [
       {
@@ -316,6 +334,13 @@
     "images": [
       "/images/products/plastic-thatch-roof-tiles-gazebo-construction-png.jpg"
     ],
+    "imageAlt": {
+      "en": "Plastic thatch roof tiles on a private-home gazebo — UV-grade synthetic thatch panels for garden gazebos and island homes",
+      "ru": "Пластиковые соломенные черепицы на беседке частного дома — УФ-стойкие синтетические панели для садовых беседок и островных домов",
+      "es": "Tejas de paja plástica en un gazebo de casa particular — paneles sintéticos de grado UV para gazebos de jardín y viviendas isleñas",
+      "it": "Tegole in paglia plastica su un gazebo di abitazione privata — pannelli sintetici di grado UV per gazebo da giardino e case isolane"
+    },
+    "imageBackdrop": "white",
     "featured": true,
     "specs": [
       {
@@ -410,6 +435,12 @@
     "images": [
       "/images/products/customizable-imitation-nipa-thatch-roof-panels.jpg"
     ],
+    "imageAlt": {
+      "en": "Imitation nipa thatch roof panels on a tropical resort building — customizable synthetic nipa panels for eco-lodges",
+      "ru": "Панели имитации соломенной кровли нипа на здании тропического резорта — настраиваемые синтетические панели для эко-лоджей",
+      "es": "Paneles de imitación de paja nipa en un edificio de resort tropical — paneles sintéticos personalizables para eco-lodges",
+      "it": "Pannelli di imitazione in paglia nipa su un edificio di resort tropicale — pannelli sintetici personalizzabili per eco-lodge"
+    },
     "featured": true,
     "specs": [
       {
@@ -504,6 +535,12 @@
     "images": [
       "/images/products/artificial-palm-leaf-thatch-panels.jpg"
     ],
+    "imageAlt": {
+      "en": "Artificial palm leaf thatch roof with a natural frond look — synthetic palm-leaf panels for villas and resorts",
+      "ru": "Искусственная соломенная кровля из пальмовых листьев с естественным видом — синтетические панели для вилл и резортов",
+      "es": "Cubierta de paja de hojas de palmera artificiales con aspecto natural de fronda — paneles sintéticos para villas y resorts",
+      "it": "Copertura in paglia di foglie di palma artificiali dall'aspetto naturale — pannelli sintetici per ville e resort"
+    },
     "featured": true,
     "specs": [
       {
@@ -598,6 +635,12 @@
     "images": [
       "/images/products/custom-plastic-coconut-thatch-roof-resort-seaview-villa.jpg"
     ],
+    "imageAlt": {
+      "en": "Custom plastic coconut thatch roof on a resort seaview villa — synthetic coconut thatch panels for coastal villas",
+      "ru": "Пластиковая соломенная кровля из кокоса на приморской вилле резорта — синтетические панели из кокосовой соломы для вилл у моря",
+      "es": "Cubierta sintética de paja de coco a medida en una villa con vista al mar — paneles sintéticos de coco para villas costeras",
+      "it": "Copertura su misura in paglia di cocco su una villa vista mare — pannelli sintetici di cocco per ville costiere"
+    },
     "featured": true,
     "specs": [
       {
@@ -692,6 +735,12 @@
     "images": [
       "/images/products/resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels.jpg"
     ],
+    "imageAlt": {
+      "en": "Fire-retardant artificial palm thatch roof on a resort tiki hut — Class B1 synthetic palm panels for hotels and villas",
+      "ru": "Огнезащитная искусственная кровля из пальмы на тики-хат резорта — синтетические панели класса B1 для отелей и вилл",
+      "es": "Cubierta de paja de palma artificial ignífuga en un tiki hut de resort — paneles sintéticos clase B1 para hoteles y villas",
+      "it": "Copertura ignifuga in paglia di palma artificiale su una capanna tiki — pannelli sintetici classe B1 per hotel e ville"
+    },
     "featured": true,
     "specs": [
       {
@@ -786,6 +835,12 @@
     "images": [
       "/images/products/zoo-park-artificial-nipa-hut-thatch-roof-manufacturer.jpg"
     ],
+    "imageAlt": {
+      "en": "Artificial nipa hut thatch roof in a zoo park — synthetic nipa thatch panels for zoo and theme-park buildings",
+      "ru": "Искусственная соломенная кровля нипа на хижине в зоопарке — синтетические панели нипа для зоопарков и тематических парков",
+      "es": "Cubierta de paja nipa artificial en una choza de zoológico — paneles sintéticos nipa para zoológicos y parques temáticos",
+      "it": "Copertura in paglia nipa artificiale su una capanna in parco zoologico — pannelli sintetici nipa per zoo e parchi a tema"
+    },
     "featured": true,
     "specs": [
       {
@@ -880,6 +935,12 @@
     "images": [
       "/images/products/fireproof-synthetic-safari-thatched-roof-covering-for-shed.jpg"
     ],
+    "imageAlt": {
+      "en": "Fireproof synthetic safari thatch roof covering on a shed — Class B1 reed-look thatch panels for sheds and safari lodges",
+      "ru": "Огнестойкое синтетическое покрытие соломенной кровли сафари на навесе — панели класса B1 с видом камыша для навесов и сафари-лоджей",
+      "es": "Cubierta sintética de paja safari resistente al fuego en un cobertizo — paneles ignífugos clase B1 con aspecto de junco para cobertizos y lodges",
+      "it": "Copertura sintetica in paglia safari ignifuga su un capanno — pannelli ignifughi classe B1 effetto canna per capanni e lodge safari"
+    },
     "featured": true,
     "specs": [
       {
@@ -974,6 +1035,12 @@
     "images": [
       "/images/products/modern-looking-garden-gazebo-thatch-roofing.jpg"
     ],
+    "imageAlt": {
+      "en": "Modern-looking garden gazebo thatch roofing — contemporary synthetic thatch panels for residential garden gazebos",
+      "ru": "Соломенная кровля садовой беседки в современном стиле — синтетические панели для беседок в частных садах",
+      "es": "Cubierta de paja moderna para gazebo de jardín — paneles sintéticos contemporáneos para gazebos residenciales",
+      "it": "Copertura in paglia per gazebo da giardino dal look moderno — pannelli sintetici contemporanei per gazebo residenziali"
+    },
     "featured": true,
     "specs": [
       {
@@ -1068,6 +1135,12 @@
     "images": [
       "/images/products/long-lifespan-synthetic-patio-thatch-roof-designs.jpg"
     ],
+    "imageAlt": {
+      "en": "Long-lifespan synthetic patio thatch roof — weather-resistant artificial thatch panels for outdoor patios",
+      "ru": "Долговечная синтетическая соломенная кровля для патио — погодостойкие искусственные панели для открытых патио",
+      "es": "Cubierta de paja sintética de larga vida para patio — paneles artificiales resistentes al clima para patios exteriores",
+      "it": "Copertura in paglia sintetica a lunga durata per patio — pannelli artificiali resistenti agli agenti atmosferici per patii esterni"
+    },
     "featured": true,
     "specs": [
       {

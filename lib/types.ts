@@ -63,6 +63,13 @@ export interface Product {
   priceMin: number;
   priceMax: number;
   images: string[];
+  /** Localized alt text describing the product photo (SEO + accessibility). */
+  imageAlt?: LocalizedString;
+  /**
+   * 'white' marks photos shot on a pure white background so the UI can blend
+   * them into the themed surface instead of showing a stark white box.
+   */
+  imageBackdrop?: 'white';
   specs: ProductSpec[];
   packaging: PackagingSpec;
   installationGuide: LocalizedString;
