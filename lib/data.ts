@@ -112,6 +112,14 @@ export function getLocalized<T extends Record<Locale, string>>(
   return obj[locale] || obj.en;
 }
 
+/** Locale-exact lookup with no English fallback, for copy that ships per locale. */
+export function pickLocalized(
+  obj: Partial<Record<Locale, string>> | undefined,
+  locale: Locale
+): string | undefined {
+  return obj?.[locale];
+}
+
 export function getCategoryBySlug(slug: string) {
   return categories.find((c) => c.slug === slug);
 }

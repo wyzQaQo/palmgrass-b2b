@@ -711,7 +711,7 @@
       "it": "Pannelli ignifughi in paglia di palma artificiale per resort, hotel e capanne tiki"
     },
     "shortDescription": {
-      "en": "Fire-retardant artificial palm thatch roofing panels for resort hotels, villas and tiki huts. Class B1 flame retardant, UV-grade PE/nylon, 500x500mm, OEM",
+      "en": "Fire-retardant artificial palm thatch tiki hut roof panels for resort hotels, villas and tiki bars. Class B1 flame retardant, UV-grade PE/nylon, 500x500mm, OEM",
       "ru": "Огнезащитная соломенная кровля для тики-хат, отелей и вилл. Класс B1, УФ-стойкий PE/нейлон, панели 500x500 мм, размеры OEM, цена с завода.",
       "es": "Cubierta de paja ignífuga para tiki hut, hoteles y villas. Clase B1, PE/nylon resistente a UV, paneles 500x500 mm, tallas OEM, precio mayorista.",
       "it": "Pannelli ignifughi in paglia di palma artificiale per resort, hotel, ville e capanne tiki. Classe B1, PE/nylon grado UV."
@@ -723,7 +723,7 @@
       "it": "PalmGrass Pro produce questi pannelli ignifughi in paglia di palma artificiale per resort, hotel, ville e capanne tiki. Formulazione ritardante di fiamma Classe B1 per ambienti di ospitalità e luoghi pubblici, con pigmenti stabili ai raggi UV per un uso prolungato all'aperto."
     },
     "seoKeywords": {
-      "en": "synthetic thatch,resort hotel tiki hut fire retardant palm thatch panels,B2B wholesale,fire retardant",
+      "en": "tiki hut roof,tiki hut roof panels,tiki bar roof,synthetic thatch,resort hotel tiki hut fire retardant palm thatch panels,B2B wholesale,fire retardant",
       "ru": "искусственная солома,опт,resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels",
       "es": "techo sintético,mayorista,resort-hotel-tiki-hut-fire-retardant-palm-thatch-panels",
       "it": "paglia sintetica, capanna tiki ignifuga, all'ingrosso B2B, ignifuga"
@@ -798,6 +798,164 @@
       "ru": "Огнезащитная соломенная кровля для тики-хат | PalmGrass",
       "es": "Cubierta de Paja Ignífuga para Tiki Hut | PalmGrass Pro",
       "it": "Copertura ignifuga per capanne tiki | PalmGrass Pro"
+    },
+    "answer_lead": {
+      "en": "PalmGrass Pro tiki hut roof panels (PG-TCH-008) are fire-retardant artificial palm thatch tiles, 500 × 500 mm, made from UV-grade PE/nylon. Each panel carries an optional Class B1 flame-retardant treatment with a DIN 4102-1 Class B1 test report available, and an 8–15+ year outdoor service life — a low-maintenance alternative to natural palm thatch that needs re-thatching every 2–4 years."
+    },
+    "use_cases": [
+      {
+        "scenario": {
+          "en": "Resort hotel tiki huts"
+        },
+        "detail": {
+          "en": "Uniform 500 × 500 mm palm thatch panels give guest huts and beach bars a natural tiki look with optional Class B1 flame-retardant performance."
+        }
+      },
+      {
+        "scenario": {
+          "en": "Tiki bars and restaurants"
+        },
+        "detail": {
+          "en": "A fire-retardant tiki hut roof for open-air bars and restaurant terraces: Class B1 treatment and a DIN 4102-1 test report are available for the project safety review."
+        }
+      },
+      {
+        "scenario": {
+          "en": "Poolside cabanas and palapas"
+        },
+        "detail": {
+          "en": "UV-grade PE/nylon holds its color on sunny pool decks and coastal resorts, without the re-thatching cycle of natural palm thatch."
+        }
+      },
+      {
+        "scenario": {
+          "en": "Overwater villas and island bungalows"
+        },
+        "detail": {
+          "en": "Lightweight panels fix to timber or steel battens on 25°–45° villa roofs, keeping the traditional palm thatch look above water bungalows and island villas."
+        }
+      },
+      {
+        "scenario": {
+          "en": "Theme parks and water parks"
+        },
+        "detail": {
+          "en": "Repeatable palm thatch appearance for themed buildings and tiki huts across large sites, with OEM panel sizes and MOQ from 200 m²."
+        }
+      }
+    ],
+    "comparison": {
+      "ours_label": {
+        "en": "PalmGrass Pro synthetic palm thatch"
+      },
+      "alternative_label": {
+        "en": "Natural palm thatch"
+      },
+      "rows": [
+        {
+          "dimension": {
+            "en": "Fire rating"
+          },
+          "ours": {
+            "en": "Class B1 optional — DIN 4102-1 test report available"
+          },
+          "alternative": {
+            "en": "No standard fire rating"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Service life"
+          },
+          "ours": {
+            "en": "8–15+ years outdoors"
+          },
+          "alternative": {
+            "en": "2–4 years"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Maintenance"
+          },
+          "ours": {
+            "en": "Low maintenance — no re-thatching"
+          },
+          "alternative": {
+            "en": "Re-thatch every 2–4 years"
+          }
+        },
+        {
+          "dimension": {
+            "en": "UV & weather"
+          },
+          "ours": {
+            "en": "UV-grade PE/nylon, UV aging tested to ASTM G154"
+          },
+          "alternative": {
+            "en": "Weakens under sun and rain"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Installation"
+          },
+          "ours": {
+            "en": "500 × 500 mm panels on battens at 30 cm centers, stainless screws"
+          },
+          "alternative": {
+            "en": "Hand-laid bundles tied to rafters"
+          }
+        },
+        {
+          "dimension": {
+            "en": "Price band"
+          },
+          "ours": {
+            "en": "$14–$23 per panel, factory direct"
+          },
+          "alternative": {
+            "en": "Recurring re-thatching cost every 2–4 years"
+          }
+        }
+      ]
+    },
+    "seo": {
+      "en": {
+        "title": "Tiki Hut Roof Panels — Fire Retardant Artificial Palm Thatch",
+        "h1": "Tiki Hut Roof — Fire Retardant Artificial Palm Thatch Panels for Resorts and Hotels",
+        "metaDescription": "Tiki hut roof panels in fire-retardant artificial palm thatch for resort hotels, villas and tiki bars. Class B1 flame retardant, UV-grade PE/nylon, 500×500 mm, OEM.",
+        "blocks": [
+          {
+            "heading": "Tiki Hut Roof Materials: Artificial Palm Thatch vs. Natural Thatch",
+            "paragraphs": [
+              "A tiki hut roof is traditionally covered with natural palm thatch, which looks authentic but typically needs replacing every 2–4 years. This tiki hut roof uses UV-grade PE/nylon palm thatch panels that hold their color and structure for 8–15+ years outdoors, so a resort replaces a natural thatch roof several times over the life of one synthetic installation.",
+              "Each panel is a 500 × 500 mm module with a uniform palm-leaf profile. That makes panel counts and freight volumes predictable for resort developers, hospitality contractors and wholesale importers — especially on multi-hut projects such as beach bars, poolside palapas and overwater villa roofs."
+            ]
+          },
+          {
+            "heading": "What Class B1 Fire Rating Means for a Tiki Bar or Resort Roof",
+            "paragraphs": [
+              "Fire safety is the main reason hotels, tiki bars and public venues move away from natural thatch. This tiki hut roof can be supplied with Class B1 flame-retardant treatment, with a DIN 4102-1 Class B1 test report available; Class A options with additional fire-retardant coating are available for hotel and public venue projects.",
+              "For a tiki bar or resort building, the fire rating is the first thing a project safety review asks about: it documents how the roof material reacts to fire. Request the Class B1 DIN 4102-1 test report with your quotation and confirm it against the fire requirements for your project type before ordering."
+            ]
+          },
+          {
+            "heading": "Tiki Hut Roof Panel Size, Roof Pitch and Fixing",
+            "paragraphs": [
+              "Panels measure 500 × 500 mm (custom OEM sizes available) and are packed 10 per carton. Each carton measures 52 × 42 × 38 cm, weighs 12 kg and occupies 0.083 m³ — enter your panel quantity in the CBM calculator above to estimate container volume.",
+              "For a durable tiki hut roof, set the roof pitch at 25°–45° and install battens at 30 cm centers perpendicular to the rafters. Fix the panels with stainless steel screws at 25–30 cm intervals on purlins, overlap rows by 10–15 cm, and seal ridge caps with UV-resistant adhesive. When installed to this guide, the system is rated for sustained winds up to 120 km/h; coastal projects should add the reinforced fixing kit with extra anchor points. Full PDF installation drawings are supplied with each order."
+            ]
+          },
+          {
+            "heading": "Tiki Hut Roof Cost, MOQ and OEM Options",
+            "paragraphs": [
+              "Tiki hut roof panels are priced from $14 to $23 per panel, factory-direct from PalmGrass Pro. Standard MOQ is 200 m² (approx. 800–1,000 tiles depending on profile); mixed-color orders from 100 m² may be accepted for first-time partners, and sample boxes are available before a bulk commitment.",
+              "OEM panel sizes, colors and profiles are available for resort developers, hotel contractors and wholesale thatch importers. Send your roof drawings or panel quantity for a quotation within 24 hours."
+            ]
+          }
+        ]
+      }
     }
   },
   {

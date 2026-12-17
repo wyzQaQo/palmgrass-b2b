@@ -30,23 +30,48 @@ export interface ProductSpec {
   value: LocalizedString;
 }
 
+/**
+ * Per-locale copy: a locale is only rendered when it has its own text, never
+ * backfilled with English, so copy can ship one locale at a time.
+ */
+export type LocaleText = Partial<LocalizedString>;
+
 /** Scenario an answer engine can quote on its own (GEO use-case block). */
 export interface ProductUseCase {
-  scenario: LocalizedString;
-  detail: LocalizedString;
+  scenario: LocaleText;
+  detail: LocaleText;
 }
 
 /** One row of the head-to-head table against the incumbent material. */
 export interface ProductComparisonRow {
-  dimension: LocalizedString;
-  ours: LocalizedString;
-  alternative: LocalizedString;
+  dimension: LocaleText;
+  ours: LocaleText;
+  alternative: LocaleText;
 }
 
 export interface ProductComparison {
-  ours_label: LocalizedString;
-  alternative_label: LocalizedString;
+  ours_label: LocaleText;
+  alternative_label: LocaleText;
   rows: ProductComparisonRow[];
+}
+
+/** One long-form H2 section of per-locale SEO copy on the product page. */
+export interface ProductSeoBlock {
+  heading: string;
+  paragraphs?: string[];
+  bullets?: string[];
+}
+
+/** Page-level SEO overrides for a single locale. */
+export interface ProductSeoOverride {
+  /** <title> override (still clamped by buildMetadata). */
+  title?: string;
+  /** H1 override. */
+  h1?: string;
+  /** Meta description override. */
+  metaDescription?: string;
+  /** Extra H2 sections rendered after the comparison block. */
+  blocks?: ProductSeoBlock[];
 }
 
 export interface Product {
@@ -74,12 +99,14 @@ export interface Product {
   packaging: PackagingSpec;
   installationGuide: LocalizedString;
   certifications: Certification[];
-  /** GEO: self-contained 40-60 word answer rendered under the H1. */
-  answer_lead?: LocalizedString;
+  /** GEO: self-contained 40-60 word answer rendered under the H1 (falls back to description when the locale has no copy). */
+  answer_lead?: LocaleText;
   /** GEO: scenarios the product is specified for. */
   use_cases?: ProductUseCase[];
   /** GEO: comparison against the incumbent material (natural thatch). */
   comparison?: ProductComparison;
+  /** Long-form SEO copy per locale; a locale without an entry keeps the default template. */
+  seo?: Partial<Record<Locale, ProductSeoOverride>>;
   featured?: boolean;
   tags?: string[];
 }
