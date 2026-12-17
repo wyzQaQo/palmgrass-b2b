@@ -17,6 +17,7 @@ import {
 import {
   getProductBySlug,
   getLocalized,
+  pickLocalized,
   getCategoryById,
   getSiblingProducts,
   getRelatedProducts,
@@ -49,17 +50,20 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) return {};
-  const name = getLocalized(product.name, locale as Locale);
-  const description = getLocalized(product.shortDescription, locale as Locale);
+  const loc = locale as Locale;
+  const name = getLocalized(product.name, loc);
+  const seo = product.seo?.[loc];
+  const description =
+    seo?.metaDescription ?? getLocalized(product.shortDescription, loc);
   const keywordsRaw = product.seoKeywords
-    ? getLocalized(product.seoKeywords, locale as Locale)
+    ? getLocalized(product.seoKeywords, loc)
     : '';
   const keywords = keywordsRaw
     ? keywordsRaw.split(',').map((k) => k.trim()).filter(Boolean)
     : undefined;
 
   return buildMetadata({
-    title: name,
+    title: seo?.title ?? name,
     description,
     path: `/products/${slug}`,
     locale,
@@ -115,31 +119,41 @@ export default async function ProductDetailPage({
     description: getLocalized(c.description, loc)
   }));
 
-  // GEO fields — every product carries all three (see _audit/enrich_palmgrass_products.py).
-  const answerLead = product.answer_lead
-    ? getLocalized(product.answer_lead, loc)
-    : description;
-  const useCases = (product.use_cases ?? []).map((uc) => ({
-    scenario: getLocalized(uc.scenario, loc),
-    detail: getLocalized(uc.detail, loc)
-  }));
-  const comparison = product.comparison
-    ? {
-        oursLabel: getLocalized(product.comparison.ours_label, loc),
-        alternativeLabel: getLocalized(product.comparison.alternative_label, loc),
-        rows: product.comparison.rows.map((row) => ({
-          dimension: getLocalized(row.dimension, loc),
-          ours: getLocalized(row.ours, loc),
-          alternative: getLocalized(row.alternative, loc)
-        }))
-      }
-    : null;
+  const seo = product.seo?.[loc];
 
-  // H1 = product name + core category word, unless the name already carries it.
+  // GEO fields: only the active locale's own copy is rendered (no English
+  // fallback), so a locale without an entry keeps the default template.
+  const answerLead = pickLocalized(product.answer_lead, loc) ?? description;
+  const useCases = (product.use_cases ?? []).flatMap((uc) => {
+    const scenario = pickLocalized(uc.scenario, loc);
+    const detail = pickLocalized(uc.detail, loc);
+    return scenario && detail ? [{ scenario, detail }] : [];
+  });
+  const comparison = (() => {
+    const raw = product.comparison;
+    if (!raw) return null;
+    const oursLabel = pickLocalized(raw.ours_label, loc);
+    const alternativeLabel = pickLocalized(raw.alternative_label, loc);
+    if (!oursLabel || !alternativeLabel) return null;
+    const rows = raw.rows.flatMap((row) => {
+      const dimension = pickLocalized(row.dimension, loc);
+      const ours = pickLocalized(row.ours, loc);
+      const alternative = pickLocalized(row.alternative, loc);
+      return dimension && ours && alternative
+        ? [{ dimension, ours, alternative }]
+        : [];
+    });
+    return rows.length > 0 ? { oursLabel, alternativeLabel, rows } : null;
+  })();
+
+  // H1 = SEO override, else product name + core category word unless the name
+  // already carries it.
   const categoryInName =
     categoryName.length > 0 &&
     name.toLowerCase().includes(categoryName.toLowerCase());
-  const h1 = categoryName && !categoryInName ? `${name} — ${categoryName}` : name;
+  const h1 =
+    seo?.h1 ??
+    (categoryName && !categoryInName ? `${name} — ${categoryName}` : name);
 
   // The spec table mirrors the specs field and adds the packaging data the
   // page already computes for the CBM calculator.
@@ -147,7 +161,7 @@ export default async function ProductDetailPage({
     ...specs,
     {
       label: t('specCartonSize'),
-      value: `${product.packaging.lengthCm} × ${product.packaging.widthCm} × ${product.packaging.heightCm} mm`
+      value: `${product.packaging.lengthCm} × ${product.packaging.widthCm} × ${product.packaging.heightCm} cm`
     },
     { label: t('specCartonWeight'), value: `${product.packaging.weightKg} kg` },
     {
@@ -166,9 +180,12 @@ export default async function ProductDetailPage({
 
   const material = rawSpecValue(product, 'material', loc);
   const fireRating = rawSpecValue(product, 'fire', loc);
-  const serviceLife = product.comparison?.rows.find((r) =>
-    r.dimension.en.toLowerCase().includes('life')
-  )?.ours;
+  const serviceLife = pickLocalized(
+    product.comparison?.rows.find((r) =>
+      (r.dimension.en ?? '').toLowerCase().includes('life')
+    )?.ours,
+    loc
+  );
 
   const keywords = [
     name,
@@ -221,7 +238,7 @@ export default async function ProductDetailPage({
     useCases,
     comparison,
     fireRating,
-    serviceLife: serviceLife ? getLocalized(serviceLife, loc) : undefined,
+    serviceLife,
     questions: {
       whereUsed: t('faqWhereUsed'),
       fireRating: t('faqFireRating'),
@@ -356,6 +373,27 @@ export default async function ProductDetailPage({
             />
           </section>
         )}
+
+        {seo?.blocks?.map((block) => (
+          <section key={block.heading} className="mt-14" data-seo-block>
+            <h2 className="mb-4 text-2xl font-bold">{block.heading}</h2>
+            {block.paragraphs?.map((paragraph, i) => (
+              <p
+                key={i}
+                className="mb-4 max-w-3xl text-sm leading-relaxed text-muted-foreground"
+              >
+                {paragraph}
+              </p>
+            ))}
+            {block.bullets && block.bullets.length > 0 && (
+              <ul className="mb-4 max-w-3xl list-disc space-y-2 pl-5 text-sm text-muted-foreground">
+                {block.bullets.map((bullet) => (
+                  <li key={bullet}>{bullet}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))}
 
         <section className="mt-14">
           <h2 className="mb-6 text-2xl font-bold">{t('descriptionTitle')}</h2>
